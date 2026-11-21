@@ -10,3 +10,138 @@ to compile/convert the ts code to js
     -> npx tsc
 
 Continue from session 15 -> the switchboard topic slide 18-> 
+
+
+Explain Hoisting -> 
+Slide 40 -> 
+
+1
+2 3
+4 5 6 
+7 8 9 10 
+11 12 13 14 15
+
+
+* 
+* * 
+* * *
+* * * *
+* * * * *
+* * * *
+* * *
+* *
+*
+
+
+//if any statement at any point gives error assume that the ouput for that statement is error 
+//and then we have commented that line and tell rest of the output as well
+
+//iife?
+
+var variable = 10;
+// var variable_2: undefined
+(()=>{
+    //variable_3: undefined
+   variable_3 = 35;
+   console.log(variable_3); 
+   var variable_3 = 45;
+   variable_2 = 15;
+   console.log(variable);
+})();
+
+console.log(variable_2);
+console.log(variable_3);
+var variable=30;
+
+GS 
+variable = 10
+
+Output 
+35
+10
+15
+error
+
+
+function test() {
+    {
+        let letVariable = 10;
+        const constVariable = 30;
+    }
+    var ab = 20;
+    console.log(letVariable); //error
+    console.log(constVariable); /error
+    console.log(ab); //20
+    console.log(letVariable); //error
+    console.log(constVariable); //error
+}
+
+test();
+console.log(ab);  //error
+console.log(letVariable); //error
+console.log(constVariable); /error
+
+
+
+function test(){
+
+    //abcd2: undefined -> 10 -> 40 -> 500
+
+    var abcd2 = 10;
+    console.log(abcd2);// 10
+    {
+        var abcd2 = 40;
+        console.log(abcd2);//
+    }
+    {
+        let abcd2 = 50;
+        console.log(abcd2);//
+    }
+    {
+        abcd2 = 500;
+        console.log(abcd2);//
+    }
+    {
+        let abcd2 = 100;
+        console.log(abcd2);//
+    }
+    let abcd3 = 20;
+    console.log(abcd2);// 500
+}
+test();
+
+
+
+function tempExplain(){
+    let a = 10;
+    {
+        let a = 300;
+        console.log(a);
+    }
+    {
+        console.log(a); 
+        a = 100;
+    }
+    
+    console.log(a);
+}
+tempExplain();
+
+
+//error - illelegal shadowing
+
+// are currrently present in same scope
+let a = 100;
+{
+    var a = 200;
+    console.log(a);
+}
+console.log(a)
+
+
+
+let a = 200;
+let a = 400;
+
+
+Session 17 -> slide 25 we need to start from here

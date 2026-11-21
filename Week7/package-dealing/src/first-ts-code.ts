@@ -93,3 +93,22 @@ function giveSum(n1: number, n2: number): number {
 }
 const sum = giveSum(10, 20);
 console.log(sum)
+
+
+type IEverything = string | number | boolean; //common layer of typing
+
+let randomValue2: IEverything = 100; //string | number | boolean
+randomValue2 = 'string';
+randomValue2 = true
+randomValue ='naman'
+
+let randomValue3: IEverything = 200;
+
+
+//blueprint 
+type IPersonFunc = (a: string, b: number) => string;
+const readPerson:IPersonFunc = (c, d) => {
+    return 'abcd'
+}
+
+readPerson('str', 102)
