@@ -145,3 +145,10 @@ let a = 400;
 
 
 Session 17 -> slide 25 we need to start from here
+
+Select all button elements having the primary class.
+Select the first student card.
+Select all elements having both status and active classes.
+
+
+session 20 - lecture 10

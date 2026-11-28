@@ -234,6 +234,9 @@
 // randomArr.push(1002)
 // console.log(randomArr)
 
+import lodash from 'lodash'
+
+const deepCLoned= lodash.deeepClone(arr1)
 
 //shallow copy -> 
 
