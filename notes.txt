@@ -152,3 +152,18 @@ Select all elements having both status and active classes.
 
 
 session 20 - lecture 10
+
+
+Subheads for next lecture 
+1. Error Handling 
+2. API calling 
+3. Browser Storage 
+
+
+
+Session 23 - Slide 16 Continue 
+right now we are starting with session 24 few topics on that
+
+session 24 - completed till slide 21 continue from 22
+
+next week i.e 12th December we will repick session 23

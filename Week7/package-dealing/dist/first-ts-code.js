@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let a = 100;
 console.log(a); //100
 a = 'abcde';
@@ -73,4 +71,14 @@ function giveSum(n1, n2) {
 }
 const sum = giveSum(10, 20);
 console.log(sum);
+let randomValue2 = 100; //string | number | boolean
+randomValue2 = 'string';
+randomValue2 = true;
+randomValue = 'naman';
+let randomValue3 = 200;
+const readPerson = (c, d) => {
+    return 'abcd';
+};
+readPerson('str', 102);
+export {};
 //# sourceMappingURL=first-ts-code.js.map

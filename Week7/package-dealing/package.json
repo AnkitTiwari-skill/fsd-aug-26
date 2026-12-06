@@ -4,12 +4,13 @@
   "description": "i am explaining how we deal with external/3rd party packages ",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
+  "module": "es6",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "convert": "npx tsc",
-    "run-js": "node dist/first-ts-code.js"
+    "run-js": "node dist/class.js"
   },
   "dependencies": {
     "is-even": "^1.0.0"
